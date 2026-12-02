@@ -1,3 +1,7 @@
+[![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/DeanYang1204/makefun-nonogram-solver-01/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/DeanYang1204/makefun-nonogram-solver-01/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
+
 # Nonogram solver — make.fun `nonogram-solver-01-run-20261202`
 
 A from-scratch nonogram solver in a single `main.ts` (Node 22, stdlib only,
